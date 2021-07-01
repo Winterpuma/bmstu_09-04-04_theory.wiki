@@ -1,0 +1,1 @@
+![](../../tree/main/src/OOP/5/1к1.png)
