@@ -1,0 +1,1 @@
+<img src="src/OOP/5/1к1.png" width="256" height="455">
