@@ -1,1 +1,0 @@
-![sf](https://github.com/Winterpuma/bmstu_09-04-04_theory/blob/main/src/OOP/5/1%D0%BA1.png?raw=true)
